@@ -1,0 +1,86 @@
+*{
+    font-family:'Times New Roman', Times, serif;
+}
+body {
+    background: linear-gradient(135deg, #367082, #1a9d66);
+    font-family:'Times New Roman', Times, serif;
+}
+
+
+div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+table {
+    background-color: #386c5fb6;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(7, 212, 116, 0.772);
+    border: none;
+}
+
+h3 {
+    text-align: center;
+    color: white;
+    position: absolute;
+    top: 40px;
+    font-size: 28px;
+}
+
+h5 {
+    background-color: #033120;
+    border-radius:10px;
+    font-size: medium;
+    text-align: center;
+    color: #fdfbfb;
+}
+
+input {
+    width: 250px;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border: 1px solid #667eea;
+    box-shadow: 0 0 8px #667eea;
+}
+
+button {
+    padding: 8px 15px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:first-of-type {
+    background-color: #28a745;
+    color: white;
+}
+
+button:last-of-type {
+    background-color: #dc3545;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.85;
+    transform: scale(1.05);
+}
+
+button:disabled {
+    background-color: #999 !important;
+    cursor: not-allowed;
+    transform: none;
+}
